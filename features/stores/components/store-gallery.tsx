@@ -17,7 +17,7 @@ export function StoreGallery({ storeName, images }: StoreGalleryProps) {
   return (
     <section
       aria-label={`${storeName} gallery`}
-      className="grid gap-4 rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[linear-gradient(155deg,rgba(18,22,28,0.98),rgba(12,15,20,0.9))] p-4"
+      className="surface-gradient grid gap-4 rounded-[var(--radius-lg)] border border-[var(--color-line)] p-4"
     >
       <div className="relative min-h-[18rem] overflow-hidden rounded-[var(--radius-md)] border border-[var(--color-line)]">
         <Image

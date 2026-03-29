@@ -24,6 +24,22 @@ export const metadata: Metadata = buildMetadata({
     "Premium tactical retail storefront scaffold for John's Airsoft and Vincent's Hobby Shop."
 });
 
+metadata.icons = {
+  icon: "/favicon.svg",
+  shortcut: "/favicon.svg",
+  apple: "/apple-touch-icon.svg"
+};
+
+const themeInitScript = `
+(() => {
+  const storageKey = "theme-preference";
+  const storedTheme = localStorage.getItem(storageKey);
+  const preferredTheme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+  const theme = storedTheme === "light" || storedTheme === "dark" ? storedTheme : preferredTheme;
+  document.documentElement.dataset.theme = theme;
+})();
+`;
+
 type RootLayoutProps = {
   children: ReactNode;
 };
@@ -33,6 +49,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
     <html
       lang="en"
       data-scroll-behavior="smooth"
+      suppressHydrationWarning
       style={
         {
           "--font-body": bodyFont.style.fontFamily,
@@ -40,6 +57,9 @@ export default function RootLayout({ children }: RootLayoutProps) {
         } as CSSProperties
       }
     >
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
+      </head>
       <body>
         <a
           href="#main-content"

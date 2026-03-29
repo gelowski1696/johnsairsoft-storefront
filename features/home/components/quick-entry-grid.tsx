@@ -13,7 +13,7 @@ export function QuickEntryGrid({ entries }: QuickEntryGridProps) {
         <Link
           key={`${entry.href}-${entry.label}`}
           href={entry.href}
-          className="group rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[linear-gradient(160deg,rgba(18,22,28,0.96),rgba(12,15,20,0.84))] p-5 transition duration-[var(--motion-base)] hover:-translate-y-0.5 hover:border-[var(--color-accent)]"
+          className="surface-gradient-deep group rounded-[var(--radius-md)] border border-[var(--color-line)] p-5 transition duration-[var(--motion-base)] hover:-translate-y-0.5 hover:border-[var(--color-accent)]"
         >
           <p className="text-xs uppercase tracking-[0.22em] text-[var(--color-accentAlt)]">
             {entry.eyebrow}

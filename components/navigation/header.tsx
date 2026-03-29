@@ -5,11 +5,12 @@ import {
   primaryNavigation,
   utilityNavigation
 } from "@/components/navigation/nav-data";
+import { ThemeToggle } from "@/components/theme/theme-toggle";
 import { PageContainer } from "@/components/ui/page-container";
 
 export function Header() {
   return (
-    <header className="sticky top-0 z-40 border-b border-[color:var(--color-line)] bg-[color:rgba(11,13,16,0.92)] backdrop-blur">
+    <header className="sticky top-0 z-40 border-b border-[color:var(--color-line)] bg-[color:var(--color-headerBg)] backdrop-blur">
       <PageContainer className="flex flex-col gap-4 py-4">
         <div className="flex flex-col gap-4 xl:flex-row xl:items-end xl:justify-between">
           <div className="space-y-2 xl:min-w-[18rem]">
@@ -25,16 +26,19 @@ export function Header() {
             </p>
           </div>
           <div className="flex flex-col gap-3 xl:min-w-[28rem] xl:items-end">
-            <div className="hidden flex-wrap items-center justify-end gap-x-4 gap-y-2 lg:flex">
-              {utilityNavigation.map((item) => (
-                <AnalyticsLink
-                  key={item.href}
-                  href={item.href}
-                  className="text-sm text-[var(--color-textMuted)] transition hover:text-[var(--color-text)]"
-                >
-                  {item.label}
-                </AnalyticsLink>
-              ))}
+            <div className="flex flex-wrap items-center justify-between gap-3 lg:justify-end">
+              <ThemeToggle />
+              <div className="hidden flex-wrap items-center justify-end gap-x-4 gap-y-2 lg:flex">
+                {utilityNavigation.map((item) => (
+                  <AnalyticsLink
+                    key={item.href}
+                    href={item.href}
+                    className="text-sm text-[var(--color-textMuted)] transition hover:text-[var(--color-text)]"
+                  >
+                    {item.label}
+                  </AnalyticsLink>
+                ))}
+              </div>
             </div>
             <AnalyticsForm
               action="/search"

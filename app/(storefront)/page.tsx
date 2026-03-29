@@ -70,7 +70,7 @@ export default async function HomePage() {
             <AnalyticsLink
               key={collection.slug}
               href={`/collections/${collection.slug}`}
-              className="rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[linear-gradient(150deg,rgba(18,22,28,0.96),rgba(12,15,20,0.84))] p-6 transition duration-[var(--motion-base)] hover:border-[var(--color-accent)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-accent)]"
+              className="surface-gradient rounded-[var(--radius-md)] border border-[var(--color-line)] p-6 transition duration-[var(--motion-base)] hover:border-[var(--color-accent)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-accent)]"
             >
               <p className="font-heading text-2xl text-[var(--color-text)]">{collection.name}</p>
               <p className="mt-3 text-sm leading-7 text-[var(--color-textMuted)]">

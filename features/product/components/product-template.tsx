@@ -88,7 +88,7 @@ export function ProductTemplate({ data }: ProductTemplateProps) {
             ))}
           </div>
         </article>
-        <article className="rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[linear-gradient(155deg,rgba(18,22,28,0.98),rgba(12,15,20,0.9))] p-6">
+        <article className="surface-gradient rounded-[var(--radius-lg)] border border-[var(--color-line)] p-6">
           <p className="text-xs uppercase tracking-[0.22em] text-[var(--color-accentAlt)]">
             Trust and support
           </p>
@@ -99,7 +99,7 @@ export function ProductTemplate({ data }: ProductTemplateProps) {
             {product.trustItems.map((item) => (
               <div
                 key={item.title}
-                className="rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[rgba(12,15,20,0.78)] p-4"
+                className="panel-overlay rounded-[var(--radius-md)] border border-[var(--color-line)] p-4"
               >
                 <h3 className="font-heading text-xl text-[var(--color-text)]">
                   {item.title}

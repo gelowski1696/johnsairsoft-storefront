@@ -47,13 +47,13 @@ export function CatalogPagination({
             ...baseParams,
             page: pageNumber === 1 ? undefined : pageNumber
           })}
-          aria-current={pageNumber === page ? "page" : undefined}
-          className={`rounded-full border px-4 py-2 text-sm transition ${
-            pageNumber === page
-              ? "border-[var(--color-accentAlt)] bg-[rgba(184,153,85,0.12)] text-[var(--color-text)]"
+            aria-current={pageNumber === page ? "page" : undefined}
+            className={`rounded-full border px-4 py-2 text-sm transition ${
+              pageNumber === page
+              ? "border-[var(--color-accentAlt)] bg-[var(--color-accentAltBg)] text-[var(--color-text)]"
               : "border-[var(--color-line)] text-[var(--color-textMuted)] hover:border-[var(--color-accent)] hover:text-[var(--color-text)]"
-          }`}
-        >
+            }`}
+          >
           {pageNumber}
         </Link>
       ))}

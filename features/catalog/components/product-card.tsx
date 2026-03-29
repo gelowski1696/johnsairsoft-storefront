@@ -11,7 +11,7 @@ type ProductCardProps = {
 
 export function ProductCard({ product, priority = false }: ProductCardProps) {
   return (
-    <article className="overflow-hidden rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[linear-gradient(160deg,rgba(18,22,28,0.98),rgba(12,15,20,0.92))] shadow-[var(--shadow-card)] transition duration-[var(--motion-base)] hover:-translate-y-0.5 hover:border-[var(--color-accent)]">
+    <article className="surface-gradient-deep overflow-hidden rounded-[var(--radius-md)] border border-[var(--color-line)] shadow-[var(--shadow-card)] transition duration-[var(--motion-base)] hover:-translate-y-0.5 hover:border-[var(--color-accent)]">
       <div className="relative aspect-[4/3] overflow-hidden">
         <Image
           src={product.image}

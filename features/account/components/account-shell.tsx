@@ -12,7 +12,7 @@ export function AccountShell({ data }: AccountShellProps) {
   return (
     <PageContainer className="space-y-8 py-10">
       <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Account" }]} />
-      <section className="rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[linear-gradient(155deg,rgba(18,22,28,0.98),rgba(12,15,20,0.9))] p-8">
+      <section className="surface-gradient rounded-[var(--radius-lg)] border border-[var(--color-line)] p-8">
         <p className="text-xs uppercase tracking-[0.24em] text-[var(--color-accentAlt)]">
           Account shell
         </p>

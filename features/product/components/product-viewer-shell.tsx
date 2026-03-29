@@ -120,9 +120,9 @@ function PosterFallback({ poster, posterAlt, description }: PosterFallbackProps)
           sizes="(max-width: 1024px) 100vw, 50vw"
           className="object-cover"
         />
-        <div className="absolute inset-0 bg-[linear-gradient(135deg,rgba(11,13,16,0.12),rgba(11,13,16,0.56))]" />
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(184,153,85,0.2),transparent_28%),linear-gradient(180deg,transparent,rgba(11,13,16,0.72))]" />
-        <div className="absolute bottom-5 left-5 right-5 rounded-[var(--radius-md)] border border-white/10 bg-[rgba(12,15,20,0.86)] p-4">
+        <div className="absolute inset-0 bg-[image:var(--color-imageScrimSoft)]" />
+        <div className="absolute inset-0 bg-[image:var(--color-imageScrimStrong)]" />
+        <div className="panel-overlay-strong absolute bottom-5 left-5 right-5 rounded-[var(--radius-md)] border border-[color:var(--color-softLine)] p-4">
           <p className="text-[0.65rem] uppercase tracking-[0.24em] text-[var(--color-accentAlt)]">
             Poster fallback
           </p>

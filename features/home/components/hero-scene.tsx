@@ -25,7 +25,7 @@ export function HeroScene({ posterImage, posterAlt }: HeroSceneProps) {
   return (
     <div className="space-y-4">
       <div
-        className="relative isolate overflow-hidden rounded-[calc(var(--radius-xl)-4px)] border border-[var(--color-line)] bg-[linear-gradient(145deg,rgba(18,22,28,0.98),rgba(10,12,16,0.92))] p-4"
+        className="surface-gradient-deep relative isolate overflow-hidden rounded-[calc(var(--radius-xl)-4px)] border border-[var(--color-line)] p-4"
         onPointerMove={(event) => {
           const bounds = event.currentTarget.getBoundingClientRect();
           const x = ((event.clientY - bounds.top) / bounds.height - 0.5) * -6;
@@ -38,11 +38,11 @@ export function HeroScene({ posterImage, posterAlt }: HeroSceneProps) {
         }}
       >
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(184,153,85,0.22),transparent_26%),radial-gradient(circle_at_bottom_left,rgba(194,40,47,0.25),transparent_32%)]" />
-        <div className="pointer-events-none absolute inset-4 rounded-[calc(var(--radius-xl)-8px)] border border-white/10" />
+        <div className="pointer-events-none absolute inset-4 rounded-[calc(var(--radius-xl)-8px)] border border-[color:var(--color-softLine)]" />
         <div className="pointer-events-none absolute inset-x-8 bottom-8 top-8 rounded-full border border-[var(--color-accentAlt)]/25 [mask-image:linear-gradient(to_bottom,transparent,black,transparent)]" />
         <div className="relative z-10 flex min-h-[24rem] items-center justify-center [perspective:1600px]">
           <div
-            className="relative aspect-[4/5] w-full max-w-[21rem] rounded-[var(--radius-lg)] border border-white/10 shadow-[0_32px_90px_rgba(0,0,0,0.48)] transition-transform duration-300 ease-[var(--motion-easeStandard)] [transform-style:preserve-3d]"
+            className="relative aspect-[4/5] w-full max-w-[21rem] rounded-[var(--radius-lg)] border border-[color:var(--color-softLine)] shadow-[var(--shadow-elevated)] transition-transform duration-300 ease-[var(--motion-easeStandard)] [transform-style:preserve-3d]"
             style={{
               transform: `rotateX(${rotateX}deg) rotateY(${rotateY}deg)`
             }}
@@ -52,14 +52,14 @@ export function HeroScene({ posterImage, posterAlt }: HeroSceneProps) {
               role="img"
               aria-label={posterAlt}
               style={{
-                backgroundImage: `linear-gradient(rgba(0,0,0,0.18), rgba(0,0,0,0.28)), url(${posterImage})`
+                backgroundImage: `var(--color-imageScrimCard), url(${posterImage})`
               }}
             />
-            <div className="absolute inset-3 rounded-[calc(var(--radius-lg)-8px)] border border-white/12" />
-            <div className="absolute -right-4 top-6 rounded-full border border-[var(--color-accentAlt)]/55 bg-[rgba(12,15,20,0.85)] px-3 py-1 text-[0.65rem] uppercase tracking-[0.24em] text-[var(--color-accentAlt)] [transform:translateZ(72px)]">
+            <div className="absolute inset-3 rounded-[calc(var(--radius-lg)-8px)] border border-[color:var(--color-softLine)]" />
+            <div className="badge-surface absolute -right-4 top-6 rounded-full border border-[var(--color-accentAlt)]/55 px-3 py-1 text-[0.65rem] uppercase tracking-[0.24em] text-[var(--color-accentAlt)] [transform:translateZ(72px)]">
               3D-ready shell
             </div>
-            <div className="absolute -left-6 bottom-12 rounded-[var(--radius-md)] border border-white/10 bg-[rgba(12,15,20,0.88)] px-4 py-3 shadow-[0_14px_40px_rgba(0,0,0,0.35)] [transform:translateZ(88px)]">
+            <div className="panel-overlay-strong absolute -left-6 bottom-12 rounded-[var(--radius-md)] border border-[color:var(--color-softLine)] px-4 py-3 shadow-[var(--shadow-card)] [transform:translateZ(88px)]">
               <p className="text-[0.65rem] uppercase tracking-[0.24em] text-[var(--color-textMuted)]">
                 Poster fallback
               </p>
@@ -67,7 +67,7 @@ export function HeroScene({ posterImage, posterAlt }: HeroSceneProps) {
                 Progressive enhancement
               </p>
             </div>
-            <div className="absolute bottom-5 right-4 rounded-[var(--radius-md)] border border-white/10 bg-[rgba(12,15,20,0.88)] px-4 py-3 [transform:translateZ(62px)]">
+            <div className="panel-overlay-strong absolute bottom-5 right-4 rounded-[var(--radius-md)] border border-[color:var(--color-softLine)] px-4 py-3 [transform:translateZ(62px)]">
               <p className="text-[0.65rem] uppercase tracking-[0.24em] text-[var(--color-textMuted)]">
                 Ready for
               </p>
@@ -84,7 +84,7 @@ export function HeroScene({ posterImage, posterAlt }: HeroSceneProps) {
             onClick={() => setAngleIndex(index)}
             className={`rounded-full border px-4 py-2 text-sm transition ${
               angleIndex === index
-                ? "border-[var(--color-accentAlt)] bg-[rgba(184,153,85,0.12)] text-[var(--color-text)]"
+                ? "border-[var(--color-accentAlt)] bg-[var(--color-accentAltBg)] text-[var(--color-text)]"
                 : "border-[var(--color-line)] text-[var(--color-textMuted)] hover:border-[var(--color-accent)]"
             }`}
             aria-label={`Show preview angle ${index + 1}`}

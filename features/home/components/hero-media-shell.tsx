@@ -50,7 +50,7 @@ export function HeroMediaShell({ media }: HeroMediaShellProps) {
   return (
     <section
       aria-label="Hero media"
-      className="space-y-4 rounded-[var(--radius-xl)] border border-[var(--color-line)] bg-[linear-gradient(145deg,rgba(18,22,28,0.98),rgba(10,12,16,0.92))] p-4 shadow-[var(--shadow-elevated)]"
+      className="surface-gradient-deep space-y-4 rounded-[var(--radius-xl)] border border-[var(--color-line)] p-4 shadow-[var(--shadow-elevated)]"
     >
       {showEnhancedPreview && canEnhance ? (
         <HeroScene
@@ -68,9 +68,9 @@ export function HeroMediaShell({ media }: HeroMediaShellProps) {
               sizes="(max-width: 1024px) 100vw, 50vw"
               className="object-cover"
             />
-            <div className="absolute inset-0 bg-[linear-gradient(135deg,rgba(11,13,16,0.1),rgba(11,13,16,0.62))]" />
-            <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(184,153,85,0.24),transparent_30%),linear-gradient(180deg,transparent,rgba(11,13,16,0.78))]" />
-            <div className="absolute left-5 top-5 rounded-full border border-[var(--color-accentAlt)]/50 bg-[rgba(12,15,20,0.78)] px-3 py-1 text-[0.65rem] uppercase tracking-[0.24em] text-[var(--color-accentAlt)]">
+            <div className="absolute inset-0 bg-[image:var(--color-imageScrimSoft)]" />
+            <div className="absolute inset-0 bg-[image:var(--color-imageScrimStrong)]" />
+            <div className="badge-surface absolute left-5 top-5 rounded-full border border-[var(--color-accentAlt)]/50 px-3 py-1 text-[0.65rem] uppercase tracking-[0.24em] text-[var(--color-accentAlt)]">
               {media.eyebrow}
             </div>
             <div className="absolute bottom-5 left-5 right-5 grid gap-4 md:grid-cols-[1fr_auto] md:items-end">
@@ -80,7 +80,7 @@ export function HeroMediaShell({ media }: HeroMediaShellProps) {
                   {media.availabilityNote}
                 </p>
               </div>
-              <div className="rounded-[var(--radius-md)] border border-white/10 bg-[rgba(12,15,20,0.82)] px-4 py-3 text-sm text-[var(--color-textMuted)]">
+              <div className="panel-overlay-strong rounded-[var(--radius-md)] border border-[color:var(--color-softLine)] px-4 py-3 text-sm text-[var(--color-textMuted)]">
                 Poster fallback active
               </div>
             </div>

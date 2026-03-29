@@ -24,7 +24,7 @@ export function Product3dSample({ product }: Product3dSampleProps) {
         ]}
       />
 
-      <section className="grid gap-8 rounded-[var(--radius-xl)] border border-[var(--color-line)] bg-[linear-gradient(155deg,rgba(18,22,28,0.98),rgba(10,12,16,0.94))] p-6 xl:grid-cols-[1.08fr_0.92fr]">
+      <section className="surface-gradient-deep grid gap-8 rounded-[var(--radius-xl)] border border-[var(--color-line)] p-6 xl:grid-cols-[1.08fr_0.92fr]">
         <div className="space-y-5">
           <div className="space-y-3">
             <p className="text-xs uppercase tracking-[0.24em] text-[var(--color-accentAlt)]">
@@ -45,14 +45,14 @@ export function Product3dSample({ product }: Product3dSampleProps) {
               modelUrl={sampleModel.modelUrl ?? ""}
             />
           ) : (
-            <div className="rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[rgba(12,15,20,0.72)] px-6 py-10 text-center text-sm leading-7 text-[var(--color-textMuted)]">
+            <div className="panel-overlay rounded-[var(--radius-lg)] border border-[var(--color-line)] px-6 py-10 text-center text-sm leading-7 text-[var(--color-textMuted)]">
               This product does not have a configured local 3D asset yet.
             </div>
           )}
         </div>
 
         <aside className="space-y-4">
-          <article className="rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[rgba(12,15,20,0.72)] p-5">
+          <article className="panel-overlay rounded-[var(--radius-lg)] border border-[var(--color-line)] p-5">
             <p className="text-xs uppercase tracking-[0.22em] text-[var(--color-accentAlt)]">
               Sample goals
             </p>
@@ -64,7 +64,7 @@ export function Product3dSample({ product }: Product3dSampleProps) {
           </article>
 
           {viewerItems.length > 1 ? (
-            <article className="rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[rgba(12,15,20,0.72)] p-5">
+            <article className="panel-overlay rounded-[var(--radius-lg)] border border-[var(--color-line)] p-5">
               <p className="text-xs uppercase tracking-[0.22em] text-[var(--color-accentAlt)]">
                 Configured 3D assets
               </p>

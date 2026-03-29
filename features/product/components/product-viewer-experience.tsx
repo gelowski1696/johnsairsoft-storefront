@@ -126,11 +126,11 @@ export function ProductViewerExperience({
 
   return (
     <div className="space-y-4">
-      <div className="relative overflow-hidden rounded-[var(--radius-xl)] border border-[var(--color-line)] bg-[linear-gradient(160deg,rgba(18,22,28,0.99),rgba(9,11,15,0.96))] shadow-[0_32px_120px_rgba(0,0,0,0.42)]">
+      <div className="relative overflow-hidden rounded-[var(--radius-xl)] border border-[var(--color-line)] bg-[linear-gradient(160deg,var(--color-viewerSurfaceFrom),var(--color-viewerSurfaceTo))] shadow-[var(--shadow-elevated)]">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(184,153,85,0.22),transparent_26%),radial-gradient(circle_at_bottom_left,rgba(194,40,47,0.14),transparent_30%),linear-gradient(180deg,rgba(255,255,255,0.02),transparent)]" />
         <div className="absolute inset-x-[12%] top-[12%] h-[32%] rounded-full bg-[radial-gradient(circle,rgba(199,166,95,0.12),transparent_72%)] blur-3xl" />
         <div className="absolute inset-x-[10%] bottom-[8%] h-[18%] rounded-full bg-[radial-gradient(circle,rgba(0,0,0,0.55),transparent_70%)] blur-2xl" />
-        <div className="absolute inset-x-0 bottom-0 h-28 bg-[linear-gradient(180deg,transparent,rgba(7,9,13,0.96))]" />
+        <div className="absolute inset-x-0 bottom-0 h-28 bg-[linear-gradient(180deg,transparent,var(--color-viewerSurfaceTo))]" />
 
         <div
           className={`relative z-10 aspect-[4/3] min-h-[22rem] touch-none select-none sm:aspect-[16/11] md:min-h-[24rem] lg:aspect-[2.2/1] lg:min-h-[26rem] ${
@@ -155,8 +155,8 @@ export function ProductViewerExperience({
                   position={[0, 0.1, defaultCameraDistance]}
                   fov={17.5}
                 />
-                <color attach="background" args={["#0b0e13"]} />
-                <fog attach="fog" args={["#0b0e13", 7.6, 12.2]} />
+                <color attach="background" args={["#0f141c"]} />
+                <fog attach="fog" args={["#0f141c", 7.6, 12.2]} />
                 <ambientLight intensity={1.8} />
                 <directionalLight position={[3.8, 2.9, 4.6]} intensity={3.1} color="#fff4da" />
                 <directionalLight position={[-3.6, 1.5, -1.6]} intensity={1.15} color="#8296bc" />
@@ -168,14 +168,14 @@ export function ProductViewerExperience({
             </Canvas>
           </ViewerErrorBoundary>
 
-          <div className="pointer-events-none absolute right-5 top-5 rounded-full border border-[var(--color-accentAlt)]/55 bg-[rgba(12,15,20,0.88)] px-3 py-1 text-[0.65rem] uppercase tracking-[0.24em] text-[var(--color-accentAlt)]">
+          <div className="badge-surface pointer-events-none absolute right-5 top-5 rounded-full border border-[var(--color-accentAlt)]/55 px-3 py-1 text-[0.65rem] uppercase tracking-[0.24em] text-[var(--color-accentAlt)]">
             Live GLB sample
           </div>
           <div className="sr-only" aria-label={posterAlt} />
         </div>
       </div>
 
-      <div className="flex flex-wrap items-center gap-3 rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[rgba(12,15,20,0.66)] px-4 py-3 text-sm text-[var(--color-textMuted)]">
+      <div className="panel-overlay-soft flex flex-wrap items-center gap-3 rounded-[var(--radius-md)] border border-[var(--color-line)] px-4 py-3 text-sm text-[var(--color-textMuted)]">
         <span className="rounded-full border border-[var(--color-accentAlt)]/50 px-3 py-1 text-[0.65rem] uppercase tracking-[0.22em] text-[var(--color-accentAlt)]">
           360 drag view
         </span>
@@ -264,7 +264,7 @@ function Model({ interactionRef, modelUrl }: ModelProps) {
 function CanvasFallback() {
   return (
     <Html center>
-      <div className="rounded-full border border-[var(--color-line)] bg-[rgba(12,15,20,0.88)] px-4 py-2 text-xs uppercase tracking-[0.22em] text-[var(--color-textMuted)]">
+      <div className="badge-surface rounded-full border border-[var(--color-line)] px-4 py-2 text-xs uppercase tracking-[0.22em] text-[var(--color-textMuted)]">
         Loading 3D model...
       </div>
     </Html>
@@ -276,7 +276,7 @@ function HeroStage() {
     <>
       <mesh position={[0, 0.05, -2.8]}>
         <planeGeometry args={[14, 8]} />
-        <meshBasicMaterial color="#0b0e13" />
+        <meshBasicMaterial color="#0f141c" />
       </mesh>
       <mesh position={[-0.1, -1.05, -0.9]} rotation={[-Math.PI / 2, 0, 0]} scale={[2.8, 0.5, 1]}>
         <circleGeometry args={[1.42, 64]} />
@@ -320,7 +320,7 @@ class ViewerErrorBoundary extends Component<
 
 function CanvasErrorFallback() {
   return (
-    <div className="flex h-full min-h-[22rem] items-center justify-center rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[rgba(10,12,16,0.94)] px-6 text-center">
+    <div className="surface-gradient-deep flex h-full min-h-[22rem] items-center justify-center rounded-[var(--radius-lg)] border border-[var(--color-line)] px-6 text-center">
       <div className="space-y-2">
         <p className="text-[0.65rem] uppercase tracking-[0.22em] text-[var(--color-accentAlt)]">
           3D unavailable

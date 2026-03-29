@@ -118,7 +118,7 @@ export function CheckoutShell({ data }: CheckoutShellProps) {
         </section>
 
         <aside className="space-y-4">
-          <section className="space-y-4 rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[linear-gradient(155deg,rgba(18,22,28,0.98),rgba(12,15,20,0.9))] p-6">
+          <section className="surface-gradient space-y-4 rounded-[var(--radius-lg)] border border-[var(--color-line)] p-6">
             <h2 className="font-heading text-2xl text-[var(--color-text)]">Order summary</h2>
             <div className="space-y-3 text-sm text-[var(--color-textMuted)]">
               {summary.lineItems.map((line) => (

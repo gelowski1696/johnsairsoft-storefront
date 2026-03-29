@@ -33,7 +33,7 @@ export function SearchShell({ pathname, data }: SearchShellProps) {
       </div>
       <AnalyticsForm
         action={pathname}
-        className="flex flex-col gap-3 rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[linear-gradient(155deg,rgba(18,22,28,0.98),rgba(12,15,20,0.9))] p-5 md:flex-row"
+        className="surface-gradient flex flex-col gap-3 rounded-[var(--radius-lg)] border border-[var(--color-line)] p-5 md:flex-row"
         eventName="search_submit"
         eventPayload={{ source: "search_page" }}
       >

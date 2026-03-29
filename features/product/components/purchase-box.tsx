@@ -15,7 +15,7 @@ export function PurchaseBox({ product }: PurchaseBoxProps) {
   const [quantity, setQuantity] = useState(1);
 
   return (
-    <div className="space-y-6 rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[linear-gradient(160deg,rgba(18,22,28,0.98),rgba(12,15,20,0.92))] p-6 lg:sticky lg:top-24">
+    <div className="surface-gradient-deep space-y-6 rounded-[var(--radius-lg)] border border-[var(--color-line)] p-6 lg:sticky lg:top-24">
       <div className="space-y-3">
         <div className="flex flex-wrap items-center gap-2 text-[0.7rem] uppercase tracking-[0.2em] text-[var(--color-textMuted)]">
           <span>{product.brand}</span>
@@ -30,7 +30,7 @@ export function PurchaseBox({ product }: PurchaseBoxProps) {
         </p>
       </div>
 
-      <div className="rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[rgba(12,15,20,0.78)] p-5">
+      <div className="panel-overlay rounded-[var(--radius-md)] border border-[var(--color-line)] p-5">
         <p className="text-sm text-[var(--color-textMuted)]">Price</p>
         <p className="mt-2 font-heading text-4xl text-[var(--color-text)]">
           {formatPeso(product.price)}

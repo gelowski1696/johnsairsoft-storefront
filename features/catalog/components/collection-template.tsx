@@ -31,7 +31,7 @@ export function CollectionTemplate({ pathname, data }: CollectionTemplateProps) 
           href: item.href
         }))}
       />
-      <section className="grid gap-8 rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[linear-gradient(155deg,rgba(18,22,28,0.98),rgba(12,15,20,0.9))] p-6 lg:grid-cols-[0.85fr_1.15fr] lg:p-8">
+      <section className="surface-gradient grid gap-8 rounded-[var(--radius-lg)] border border-[var(--color-line)] p-6 lg:grid-cols-[0.85fr_1.15fr] lg:p-8">
         <div className="space-y-4">
           <p className="text-xs uppercase tracking-[0.24em] text-[var(--color-accentAlt)]">
             Collection

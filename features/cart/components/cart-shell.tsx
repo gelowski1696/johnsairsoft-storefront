@@ -58,7 +58,7 @@ export function CartShell({ data }: CartShellProps) {
           {cart.lines.map((line) => (
             <article
               key={line.id}
-              className="grid gap-4 rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[linear-gradient(155deg,rgba(18,22,28,0.98),rgba(12,15,20,0.9))] p-5 md:grid-cols-[1fr_auto] md:items-center"
+              className="surface-gradient grid gap-4 rounded-[var(--radius-md)] border border-[var(--color-line)] p-5 md:grid-cols-[1fr_auto] md:items-center"
             >
               <div className="space-y-2">
                 <div className="flex flex-wrap items-center gap-2 text-[0.7rem] uppercase tracking-[0.18em] text-[var(--color-textMuted)]">
@@ -85,7 +85,7 @@ export function CartShell({ data }: CartShellProps) {
           ))}
         </section>
         <aside className="space-y-4">
-          <section className="space-y-4 rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[linear-gradient(155deg,rgba(18,22,28,0.98),rgba(12,15,20,0.9))] p-6">
+          <section className="surface-gradient space-y-4 rounded-[var(--radius-lg)] border border-[var(--color-line)] p-6">
             <h2 className="font-heading text-2xl text-[var(--color-text)]">Cart summary</h2>
             <div className="space-y-3 text-sm text-[var(--color-textMuted)]">
               <div className="flex justify-between gap-4">

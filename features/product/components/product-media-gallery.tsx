@@ -21,7 +21,7 @@ export function ProductMediaGallery({ items }: ProductMediaGalleryProps) {
 
   return (
     <div className="space-y-4">
-      <div className="rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[linear-gradient(160deg,rgba(18,22,28,0.98),rgba(10,12,16,0.94))] p-4 shadow-[var(--shadow-elevated)]">
+      <div className="surface-gradient-deep rounded-[var(--radius-lg)] border border-[var(--color-line)] p-4 shadow-[var(--shadow-elevated)]">
         {activeItem.kind === "image" ? (
           <div className="relative min-h-[26rem] overflow-hidden rounded-[calc(var(--radius-lg)-4px)] border border-[var(--color-line)]">
             <Image
@@ -57,7 +57,7 @@ export function ProductMediaGallery({ items }: ProductMediaGalleryProps) {
               aria-label={`Show ${item.label}`}
               className={`overflow-hidden rounded-[var(--radius-md)] border text-left transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-accent)] ${
                 isActive
-                  ? "border-[var(--color-accentAlt)] bg-[rgba(184,153,85,0.08)]"
+                  ? "border-[var(--color-accentAlt)] bg-[var(--color-accentAltBg)]"
                   : "border-[var(--color-line)] bg-[var(--color-surface)] hover:border-[var(--color-accent)]"
               }`}
             >

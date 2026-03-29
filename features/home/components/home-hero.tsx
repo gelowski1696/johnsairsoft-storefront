@@ -8,7 +8,7 @@ type HomeHeroProps = {
 
 export function HomeHero({ hero }: HomeHeroProps) {
   return (
-    <section className="grid gap-8 rounded-[var(--radius-xl)] border border-[var(--color-line)] bg-[linear-gradient(145deg,rgba(18,22,28,0.96),rgba(10,12,16,0.88))] p-6 shadow-[var(--shadow-elevated)] lg:grid-cols-[0.94fr_1.06fr] lg:p-8 xl:p-10">
+    <section className="surface-gradient-deep grid gap-8 rounded-[var(--radius-xl)] border border-[var(--color-line)] p-6 shadow-[var(--shadow-elevated)] lg:grid-cols-[0.94fr_1.06fr] lg:p-8 xl:p-10">
       <div className="flex flex-col justify-between gap-8">
         <div className="space-y-6">
           <p className="text-xs uppercase tracking-[0.28em] text-[var(--color-accentAlt)]">
@@ -41,7 +41,7 @@ export function HomeHero({ hero }: HomeHeroProps) {
           {hero.stats.map((stat) => (
             <div
               key={stat.label}
-              className="rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[rgba(12,15,20,0.82)] p-4"
+              className="panel-overlay rounded-[var(--radius-md)] border border-[var(--color-line)] p-4"
             >
               <p className="font-heading text-2xl text-[var(--color-text)]">{stat.value}</p>
               <p className="mt-2 text-sm leading-6 text-[var(--color-textMuted)]">
