@@ -1,0 +1,34 @@
+/* Generated from design/tokens.json. Run npm run tokens:sync to refresh. */
+:root {
+  --color-bg: #0b0d10;
+  --color-surface: #12161c;
+  --color-surfaceElevated: #171d25;
+  --color-panel: #1d2430;
+  --color-line: #2d3745;
+  --color-text: #f5f7fa;
+  --color-textMuted: #a7b0bd;
+  --color-accent: #c2282f;
+  --color-accentHover: #de3038;
+  --color-accentAlt: #b89955;
+  --color-success: #3dbb7a;
+  --color-warning: #f0b44c;
+  --color-danger: #ef5b5b;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --shadow-card: 0 10px 30px rgba(0,0,0,0.25);
+  --shadow-elevated: 0 24px 80px rgba(0,0,0,0.35);
+  --font-heading: 'Space Grotesk', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --motion-fast: 160ms;
+  --motion-base: 240ms;
+  --motion-slow: 420ms;
+  --motion-easeStandard: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --motion-easeEmphasis: cubic-bezier(0.16, 1, 0.3, 1);
+  --layout-container: 1280px;
+  --layout-content: 1120px;
+  --layout-gutterMobile: 16px;
+  --layout-gutterDesktop: 32px;
+}

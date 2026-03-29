@@ -1,0 +1,12 @@
+node_modules
+.next
+coverage
+playwright-report
+test-results
+.env.local
+dist
+.agent
+prompts
+johnsairsoft-public-assets-pack
+.next-start-*.log
+*.tsbuildinfo

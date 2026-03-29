@@ -1,0 +1,40 @@
+{
+  "name": "johnsairsoft-storefront",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "predev": "npm run tokens:sync",
+    "prebuild": "npm run tokens:sync",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "npm run tokens:sync && eslint .",
+    "typecheck": "tsc -p tsconfig.typecheck.json --noEmit",
+    "test": "npm run test:unit",
+    "test:unit": "npm run tokens:sync && vitest run",
+    "test:unit:watch": "vitest",
+    "test:e2e": "playwright test",
+    "tokens:sync": "node scripts/sync-design-tokens.mjs"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.7",
+    "@react-three/fiber": "^9.5.0",
+    "@tailwindcss/postcss": "^4.2.2",
+    "next": "^16.2.1",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "tailwindcss": "^4.2.2",
+    "three": "^0.182.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.5.0",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "eslint": "^9.39.4",
+    "eslint-config-next": "^16.2.1",
+    "jsdom": "^29.0.1",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.2"
+  }
+}
