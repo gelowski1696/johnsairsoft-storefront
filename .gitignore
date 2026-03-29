@@ -10,3 +10,5 @@ prompts
 johnsairsoft-public-assets-pack
 .next-start-*.log
 *.tsbuildinfo
+
+.vercel
