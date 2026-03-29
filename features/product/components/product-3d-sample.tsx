@@ -15,7 +15,7 @@ export function Product3dSample({ product }: Product3dSampleProps) {
   const sampleModel = viewerItems[0];
 
   return (
-    <PageContainer className="space-y-8 py-10">
+    <PageContainer className="space-y-6 py-6 sm:space-y-8 sm:py-10">
       <Breadcrumbs
         items={[
           { label: "Home", href: "/" },
@@ -24,13 +24,13 @@ export function Product3dSample({ product }: Product3dSampleProps) {
         ]}
       />
 
-      <section className="surface-gradient-deep grid gap-8 rounded-[var(--radius-xl)] border border-[var(--color-line)] p-6 xl:grid-cols-[1.08fr_0.92fr]">
+      <section className="surface-gradient-deep grid gap-6 rounded-[var(--radius-xl)] border border-[var(--color-line)] p-4 sm:gap-8 sm:p-6 xl:grid-cols-[1.08fr_0.92fr] xl:p-8">
         <div className="space-y-5">
           <div className="space-y-3">
             <p className="text-xs uppercase tracking-[0.24em] text-[var(--color-accentAlt)]">
               3D sample
             </p>
-            <h1 className="font-heading text-4xl text-[var(--color-text)]">
+            <h1 className="font-heading text-3xl leading-tight text-[var(--color-text)] sm:text-4xl">
               {product.name} interactive sample
             </h1>
             <p className="max-w-2xl text-sm leading-7 text-[var(--color-textMuted)]">
@@ -52,7 +52,7 @@ export function Product3dSample({ product }: Product3dSampleProps) {
         </div>
 
         <aside className="space-y-4">
-          <article className="panel-overlay rounded-[var(--radius-lg)] border border-[var(--color-line)] p-5">
+          <article className="panel-overlay rounded-[var(--radius-lg)] border border-[var(--color-line)] p-4 sm:p-5">
             <p className="text-xs uppercase tracking-[0.22em] text-[var(--color-accentAlt)]">
               Sample goals
             </p>
@@ -64,7 +64,7 @@ export function Product3dSample({ product }: Product3dSampleProps) {
           </article>
 
           {viewerItems.length > 1 ? (
-            <article className="panel-overlay rounded-[var(--radius-lg)] border border-[var(--color-line)] p-5">
+            <article className="panel-overlay rounded-[var(--radius-lg)] border border-[var(--color-line)] p-4 sm:p-5">
               <p className="text-xs uppercase tracking-[0.22em] text-[var(--color-accentAlt)]">
                 Configured 3D assets
               </p>
@@ -76,7 +76,7 @@ export function Product3dSample({ product }: Product3dSampleProps) {
             </article>
           ) : null}
 
-          <article className="rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-surface)] p-5">
+          <article className="rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-surface)] p-4 sm:p-5">
             <p className="text-xs uppercase tracking-[0.22em] text-[var(--color-accentAlt)]">
               Commerce guardrails
             </p>
@@ -90,13 +90,13 @@ export function Product3dSample({ product }: Product3dSampleProps) {
           <div className="flex flex-wrap gap-3">
             <AnalyticsLink
               href={`/products/${product.slug}`}
-              className="rounded-full bg-[var(--color-accent)] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[var(--color-accentHover)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-accent)]"
+              className="inline-flex w-full items-center justify-center rounded-full bg-[var(--color-accent)] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[var(--color-accentHover)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-accent)] sm:w-auto"
             >
               Back to product
             </AnalyticsLink>
             <AnalyticsLink
               href="/collections/airsoft-replicas"
-              className="rounded-full border border-[var(--color-line)] px-5 py-3 text-sm text-[var(--color-text)] transition hover:border-[var(--color-accent)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-accent)]"
+              className="inline-flex w-full items-center justify-center rounded-full border border-[var(--color-line)] px-5 py-3 text-sm text-[var(--color-text)] transition hover:border-[var(--color-accent)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-accent)] sm:w-auto"
             >
               Browse replicas
             </AnalyticsLink>

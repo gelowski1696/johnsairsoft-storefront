@@ -133,7 +133,7 @@ export function ProductViewerExperience({
         <div className="absolute inset-x-0 bottom-0 h-28 bg-[linear-gradient(180deg,transparent,var(--color-viewerSurfaceTo))]" />
 
         <div
-          className={`relative z-10 aspect-[4/3] min-h-[22rem] touch-none select-none sm:aspect-[16/11] md:min-h-[24rem] lg:aspect-[2.2/1] lg:min-h-[26rem] ${
+          className={`relative z-10 aspect-[1/1.02] min-h-[17.5rem] touch-none select-none sm:aspect-[4/3] sm:min-h-[21rem] md:min-h-[24rem] lg:aspect-[2.2/1] lg:min-h-[26rem] ${
             isDragging ? "cursor-grabbing" : "cursor-grab"
           }`}
           onPointerDown={handlePointerDown}
@@ -168,18 +168,21 @@ export function ProductViewerExperience({
             </Canvas>
           </ViewerErrorBoundary>
 
-          <div className="badge-surface pointer-events-none absolute right-5 top-5 rounded-full border border-[var(--color-accentAlt)]/55 px-3 py-1 text-[0.65rem] uppercase tracking-[0.24em] text-[var(--color-accentAlt)]">
+          <div className="badge-surface pointer-events-none absolute right-3 top-3 rounded-full border border-[var(--color-accentAlt)]/55 px-2.5 py-1 text-[0.6rem] uppercase tracking-[0.2em] text-[var(--color-accentAlt)] sm:right-5 sm:top-5 sm:px-3 sm:text-[0.65rem] sm:tracking-[0.24em]">
             Live GLB sample
           </div>
           <div className="sr-only" aria-label={posterAlt} />
         </div>
       </div>
 
-      <div className="panel-overlay-soft flex flex-wrap items-center gap-3 rounded-[var(--radius-md)] border border-[var(--color-line)] px-4 py-3 text-sm text-[var(--color-textMuted)]">
+      <div className="panel-overlay-soft flex flex-col items-start gap-3 rounded-[var(--radius-md)] border border-[var(--color-line)] px-4 py-3 text-sm text-[var(--color-textMuted)] sm:flex-row sm:flex-wrap sm:items-center">
         <span className="rounded-full border border-[var(--color-accentAlt)]/50 px-3 py-1 text-[0.65rem] uppercase tracking-[0.22em] text-[var(--color-accentAlt)]">
           360 drag view
         </span>
-        <span>Hold click and drag to rotate, then use the mouse wheel to zoom in or out.</span>
+        <span className="sm:hidden">Drag to inspect the model in 360 degrees.</span>
+        <span className="hidden sm:inline">
+          Hold click and drag to rotate, then use the mouse wheel to zoom in or out.
+        </span>
       </div>
     </div>
   );
@@ -207,8 +210,8 @@ function Model({ interactionRef, modelUrl }: ModelProps) {
     const distance = perspectiveCamera.position.z;
     const visibleHeight = 2 * Math.tan(MathUtils.degToRad(perspectiveCamera.fov / 2)) * distance;
     const visibleWidth = visibleHeight * aspect;
-    const widthFill = safeWidth < 768 ? 0.94 : 0.97;
-    const heightFill = safeWidth < 768 ? 0.72 : 0.84;
+    const widthFill = safeWidth < 768 ? 1.04 : 0.97;
+    const heightFill = safeWidth < 768 ? 0.82 : 0.84;
     const scaleByWidth = (visibleWidth * widthFill) / Math.max(modelSize.x, 1);
     const scaleByHeight = (visibleHeight * heightFill) / Math.max(modelSize.y, 1);
     const normalizedScale = Math.min(scaleByWidth, scaleByHeight);
@@ -218,7 +221,7 @@ function Model({ interactionRef, modelUrl }: ModelProps) {
     return {
       scene: clonedScene,
       scale: normalizedScale,
-      yOffset: modelSize.y * normalizedScale * (safeWidth < 768 ? 0.04 : 0.02)
+      yOffset: modelSize.y * normalizedScale * (safeWidth < 768 ? 0.01 : 0.02)
     };
   }, [camera, gltf.scene, size.height, size.width]);
 
